@@ -41,7 +41,7 @@
 		"@babel/eslint-parser": "7.29.20",
 		"@babel/preset-env": "7.29.20",
 		"@bhovhannes/shared-config": "0.0.1",
-		"@evilmartians/lefthook": "2.3.2",
+		"@evilmartians/lefthook": "2.3.3",
 		"@jest/globals": "30.5.0",
 		"@rollup/plugin-babel": "7.2.1",
 		"eslint": "8.57.1",
